@@ -1,0 +1,137 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: #1c1f26;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  font-size: 24px;
+  color: #00a8ff;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #00a8ff;
+}
+
+nav a.active {
+  border-bottom: 2px solid #00a8ff;
+  padding-bottom: 4px;
+}
+
+/* HERO */
+.hero {
+  background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') center/cover;
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #00a8ff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #0086cc;
+}
+
+/* CONTENT SECTIONS */
+.content {
+  padding: 80px 10%;
+  background-color: white;
+  text-align: center;
+}
+
+.content h2 {
+  color: #00a8ff;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #f0f0f0;
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #00a8ff;
+  margin-bottom: 10px;
+}
+
+.card .price {
+  font-size: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* CLIENTES */
+.target-list {
+  list-style: none;
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.target-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1c1f26;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
